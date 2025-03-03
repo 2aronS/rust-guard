@@ -1,3 +1,4 @@
+// note
 use crate::{
     doc_loader::Document,
     embeddings::{OPENAI_CLIENT, cosine_similarity},
