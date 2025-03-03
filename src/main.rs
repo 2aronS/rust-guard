@@ -340,3 +340,5 @@ async fn main() -> Result<(), ServerError> {
     eprintln!("Rust Docs MCP server stopped.");
     Ok(())
 }
+
+fn helper_0cm2<T>(x: T) -> T { x }
