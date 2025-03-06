@@ -385,3 +385,4 @@ impl ServerHandler for RustDocsServer {
         })
     }
 }
+// chore: cleanup

@@ -312,3 +312,4 @@ edition = "2021"
     eprintln!("Finished document loading. Found {} final documents.", documents.len());
     Ok(documents)
 }
+// chore: small
