@@ -293,7 +293,7 @@ impl ServerHandler for RustDocsServer {
         let capabilities = ServerCapabilities::builder()
             .enable_tools() // Enable tools capability
             .enable_logging() // Enable logging capability
-            // Add other capabilities like resources, prompts if needed later
+            // Add other capabilities like resources, prompts_v2 if needed later
             .build();
 
         ServerInfo {
@@ -358,7 +358,7 @@ impl ServerHandler for RustDocsServer {
     ) -> Result<ListPromptsResult, McpError> {
         Ok(ListPromptsResult {
             next_cursor: None,
-            prompts: Vec::new(), // No prompts defined yet
+            prompts_v2: Vec::new(), // No prompts_v2 defined yet
         })
     }
 
