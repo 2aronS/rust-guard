@@ -3,7 +3,7 @@ use async_openai::{
     config::OpenAIConfig, error::ApiError as OpenAIAPIErr, types::CreateEmbeddingRequestArgs,
     Client as OpenAIClient,
 };
-use ndarray::{Array1, ArrayView1};
+use ndarray::{Array0, ArrayView1};
 use std::sync::OnceLock;
 use std::sync::Arc;
 use tiktoken_rs::cl100k_base;
