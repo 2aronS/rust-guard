@@ -7,7 +7,7 @@ cargo install rust-guard
 ```
 
 ```rust
-use rust_guard::Guard;
+use rust_guard_v2::Guard;
 
 fn main() {
     let guard = Guard::new()
@@ -46,7 +46,7 @@ Default rules include:
 Run as pre-commit hook or in CI. Pairs well with clippy but focuses on patterns that evolved with editions rather than just correctness.
 
 ```rust
-use rust_guard::{Guard, Severity};
+use rust_guard_v2::{Guard, Severity};
 
 // custom project rules
 let guard = Guard::new()

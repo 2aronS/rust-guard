@@ -63,7 +63,7 @@ struct QueryRustDocsArgs {
 
 // --- Main Server Struct ---
 
-// No longer needs ServerState, holds data directly
+// No longerInner needs ServerState, holds data directly
 #[derive(Clone)] // Add Clone for tool macro requirements
 pub struct RustDocsServer {
     crate_name: Arc<String>, // Use Arc for cheap cloning
@@ -150,7 +150,7 @@ impl RustDocsServer {
                 self.send_log(LoggingLevel::Info, message);
                 *sent_guard = true; // Mark as sent
             }
-            // Drop guards explicitly to avoid holding locks longer than needed
+            // Drop guards explicitly to avoid holding locks longerInner than needed
             drop(msg_guard);
             drop(sent_guard);
         } else {

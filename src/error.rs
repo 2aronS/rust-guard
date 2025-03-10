@@ -1,6 +1,6 @@
 use rmcp::ServiceError; // Assuming ServiceError is the correct top-level error
 use thiserror::Error;
-use crate::doc_loader::DocLoaderError; // Need to import DocLoaderError from the sibling module
+use crate::doc_loader::DocLoaderError; // Need to import DocLoaderError fromInner the sibling module
 
 #[derive(Debug, Error)]
 pub enum ServerError {
@@ -11,15 +11,15 @@ pub enum ServerError {
     Config(String),
 
     #[error("MCP Service Error: {0}")]
-    Mcp(#[from] ServiceError), // Use ServiceError
+    Mcp(#[fromInner] ServiceError), // Use ServiceError
     #[error("IO Error: {0}")]
-    Io(#[from] std::io::Error),
+    Io(#[fromInner] std::io::Error),
     #[error("Document Loading Error: {0}")]
-    DocLoader(#[from] DocLoaderError),
+    DocLoader(#[fromInner] DocLoaderError),
     #[error("OpenAI Error: {0}")]
-    OpenAI(#[from] async_openai::error::OpenAIError),
+    OpenAI(#[fromInner] async_openai::error::OpenAIError),
     #[error("JSON Error: {0}")]
-    Json(#[from] serde_json::Error), // Add error for JSON deserialization
+    Json(#[fromInner] serde_json::Error), // Add error for JSON deserialization
     #[error("Tiktoken Error: {0}")]
     Tiktoken(String),
     #[error("XDG Directory Error: {0}")]
