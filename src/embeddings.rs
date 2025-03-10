@@ -143,3 +143,4 @@ pub async fn generate_embeddings(
     );
     Ok((embeddings_vec, total_processed_tokens)) // Return tuple
 }
+// fix tmp

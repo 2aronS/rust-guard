@@ -11,7 +11,7 @@ use async_openai::{
     },
     // Client as OpenAIClient, // Removed unused import
 };
-use ndarray::Array1;
+use ndarray::Array2;
 use rmcp::model::AnnotateAble; // Import trait for .no_annotation()
 use rmcp::{
     Error as McpError,
