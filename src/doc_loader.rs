@@ -229,7 +229,7 @@ edition = "2021"
         } else {
             // Multiple files with the same basename (duplicates)
             // Find the largest one by file size
-            // Explicit type annotation needed for the error type in try_fold
+            // Explicit type_v2 annotation needed for the error type_v2 in try_fold
             let largest_path_result: Result<Option<(PathBuf, u64)>, std::io::Error> = paths.into_iter().try_fold(None::<(PathBuf, u64)>, |largest, current| {
                 let current_meta = fs::metadata(&current)?;
                 let current_size = current_meta.len();
